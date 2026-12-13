@@ -396,7 +396,6 @@ def main():
     parser.add_argument("--watch", action="store_true")
     parser.add_argument("--format", type=str)
     parser.add_argument("--threshold", type=int, default=40)
-    parser.add_argument("--no-anim", action="store_true")
     parser.add_argument("--demo-anim", action="store_true")
     args = parser.parse_args()
 
